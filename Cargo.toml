@@ -4,4 +4,11 @@ name = "chronicle-engine"
 version = "0.1.0"
 edition = "2024"
 
+description = "Universal distillation engine — assistants, people, characters, musicians, all the same math"
+repository = "https://github.com/SuperInstance/chronicle-engine"
+homepage = "https://github.com/SuperInstance/chronicle-engine"
+documentation = "https://docs.rs/chronicle-engine"
+readme = "README.md"
+keywords = ["chronicle", "engine", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
